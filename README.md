@@ -7,6 +7,12 @@
 
 A responsive, frontend-only image gallery for adding, browsing, searching, and organizing images directly in the browser.
 
+## Live Demo
+
+**[Open the live image gallery](https://codealphatasksimagegallery.vercel.app/)**
+
+The production site is automatically updated from the `main` branch.
+
 ## Features
 
 - **Built-in demo collection:** 18 locally stored SVG demo images.
